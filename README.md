@@ -1,25 +1,25 @@
 # sampleAI
 
-A minimal Java + Maven + Spring Boot sample project that sends a sample prompt to the OpenAI Chat Completions API and prints the response.
+A minimal Java + Maven + Spring Boot sample project that sends a sample prompt to the Gemini API and prints the response.
 
 ## Prerequisites
 
 - Java 17+
 - Maven 3.9+
-- An OpenAI API key
+- A Gemini API key
 
 ## Configuration
 
 Set your key before running the app:
 
 ```bash
-export OPENAI_API_KEY="your-openai-api-key"
+export GEMINI_API_KEY="your-gemini-api-key"
 ```
 
 Optional model override:
 
 ```bash
-export OPENAI_MODEL="gpt-4o-mini"
+export GEMINI_MODEL="gemini-3.5-flash"
 ```
 
 ## Run
@@ -36,4 +36,4 @@ mvn spring-boot:run -Dspring-boot.run.arguments='Write a short poem about Java a
 
 ## Notes
 
-The app calls the OpenAI Chat Completions endpoint using the `Authorization: Bearer <key>` header and prints the first message content returned by the model.
+The app calls the Gemini `generateContent` REST endpoint using the `x-goog-api-key` header and prints the text returned by the model.

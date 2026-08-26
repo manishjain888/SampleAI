@@ -4,10 +4,10 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.stereotype.Component;
 
 @Component
-@ConfigurationProperties(prefix = "openai")
-public class OpenAiProperties {
+@ConfigurationProperties(prefix = "gemini")
+public class GeminiProperties {
     private String apiKey;
-    private String model = "gpt-4o-mini";
+    private String model = "gemini-3.5-flash";
 
     public String getApiKey() {
         return apiKey;
